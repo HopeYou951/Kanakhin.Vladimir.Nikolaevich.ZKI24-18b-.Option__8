@@ -21,7 +21,7 @@ public class Main {
     System.out.println("2 - String");
 
     int type;
-    while(true) {
+    while (true) {
       if (scanner.hasNextInt()) {
         type = scanner.nextInt();
         scanner.nextLine();
@@ -50,7 +50,7 @@ public class Main {
    * </p>
    *
    * @param scanner       объект Scanner для ввода с клавиатуры
-   * @param inputPrompt        текст подсказки для ввода нового элемента
+   * @param inputPrompt   текст подсказки для ввода нового элемента
    * @param inputSupplier функциональный интерфейс, возвращающий элемент типа T
    * @param <T>           тип элементов списка
    */
@@ -145,6 +145,7 @@ public class Main {
       }
     }
   }
+
   /**
    * Функциональный интерфейс для получения нового элемента списка.
    * <p>
@@ -166,19 +167,19 @@ public class Main {
   /**
    * Печатает меню действий, доступных пользователю для работы со списком.
    */
-    private static void printMenu() {
-      System.out.println("\n=== МЕНЮ ===");
-      System.out.println("1 Проверить, пуст ли список");
-      System.out.println("2 Установить указатель в начало");
-      System.out.println("3 Установить указатель в конец");
-      System.out.println("4 Добавить элемент после указателя");
-      System.out.println("5 Добавить элемент до указателя");
-      System.out.println("6 Удалить элемент после указателя");
-      System.out.println("7 Удалить элемент до указателя");
-      System.out.println("8 Переместить указатель вправо");
-      System.out.println("9 Переместить указатель влево");
-      System.out.println("10 Обменять значения соседних элементов");
-      System.out.println("11 Вывести список");
-      System.out.println("12 Выход");
-    }
+  private static void printMenu() {
+    System.out.println("\n=== МЕНЮ ===");
+    System.out.println("1 Проверить, пуст ли список");
+    System.out.println("2 Установить указатель в начало");
+    System.out.println("3 Установить указатель в конец");
+    System.out.println("4 Добавить элемент после указателя");
+    System.out.println("5 Добавить элемент до указателя");
+    System.out.println("6 Удалить элемент после указателя");
+    System.out.println("7 Удалить элемент до указателя");
+    System.out.println("8 Переместить указатель вправо");
+    System.out.println("9 Переместить указатель влево");
+    System.out.println("10 Обменять значения соседних элементов");
+    System.out.println("11 Вывести список");
+    System.out.println("12 Выход");
   }
+}
